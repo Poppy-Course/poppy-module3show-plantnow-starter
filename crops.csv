@@ -1,0 +1,24 @@
+id,name,category,season,days,squares,plant_as,window_start_weeks,window_end_weeks
+tomato,Tomato,fruiting-vegetables,warm,50,1,transplant,1,2
+radish,Radish,root-vegetables,cool,25,1,seed,-6,-2
+head-lettuce,Head lettuce,leafy-greens,cool,50,1,seed,-4,-2
+carrot,Carrot,root-vegetables,cool,54,1,seed,-4,0
+basil,Basil,herbs,tender-perennial,70,1,transplant,2,
+spinach,Spinach,leafy-greens,cool,40,1,seed,-6,-4
+kale,Kale,leafy-greens,cool,65,1,seed,-6,-4
+sweet-pepper,Sweet / bell pepper,fruiting-vegetables,warm,65,1,transplant,2,3
+cilantro,Cilantro / coriander,herbs,cool,60,1,seed,-4,-1
+pumpkin,Pumpkin,cucurbits-and-melons,warm,100,2,seed,2,3
+summer-squash,Zucchini / summer squash,cucurbits-and-melons,warm,50,2,seed,0,2
+cucumber,Cucumber,cucurbits-and-melons,warm,50,1,seed,0,2
+bush-bean,Bush bean,legumes-and-corn,warm,48,1,seed,0,2
+pole-bean,Pole bean,legumes-and-corn,warm,48,1,seed,0,2
+snap-pea,Snap pea / pea,legumes-and-corn,cool,60,1,seed,-6,-4
+beet,Beet,root-vegetables,cool,50,1,seed,-4,0
+broccoli,Broccoli,brassicas,cool,60,1,transplant,-6,-2
+corn,Corn,legumes-and-corn,warm,65,1,seed,0,
+eggplant,Eggplant,fruiting-vegetables,warm,60,1,transplant,2,3
+hot-pepper,"Hot pepper (chili, jalapeno, habanero)",fruiting-vegetables,warm,65,1,transplant,2,3
+bok-choy,Bok choy,brassicas,cool,40,1,transplant,-4,-2
+turnip,Turnip,root-vegetables,cool,40,1,seed,-6,-2
+swiss-chard,Swiss chard,leafy-greens,cool,40,1,seed,-4,-2
